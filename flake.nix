@@ -93,7 +93,6 @@
             pkgs.makeWrapper
             pkgs.pkg-config
             pkgs.openssl
-            pkgs.libsqlite
             pkgs.git
           ];
 
@@ -120,7 +119,6 @@
             pkgs.sqlite
             pkgs.pkg-config
             pkgs.openssl
-            pkgs.libsqlite
             pkgs.cacert
           ];
 
